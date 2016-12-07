@@ -6,4 +6,18 @@ Welcome to the choc_bargain wiki!
 
 **Output :** The maximum profit `Max{Sum{i = 1 to M}{p(s_i) - p(b_i)}}` for an optimum number `M` of transactions.
 
-**Constraints :** Scoutz can commit up to `K` transactions (so M in [0,K]) and times of transactions are in increasing order `1 < b_1 < s_1 < b_2 < ... < b_M < s_M < N` 
+**Constraint :** Scoutz can commit up to `K` transactions (so M in [0,K]) and times of transactions are in increasing order `1 < b_1 < s_1 < b_2 < ... < b_M < s_M < N` 
+
+#The Data
+
+##Description
+
+**Input :** From the first line of `stdin` we read `N = # days` and `K = # transactions`.In the next line there would be `N` integers seperated by a space representing the sequence `p(1),p(2), ... , p(N)`.
+
+**Output :** Print to `stdout` an integer `P` the maximum profit.
+
+**Data Constraints :** 
+
+* `1 < N < 10^5`
+* `1 < K < 10^3`
+* `1 < p(i) < 10^4`
