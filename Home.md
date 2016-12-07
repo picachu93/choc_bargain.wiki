@@ -21,3 +21,10 @@ Welcome to the choc_bargain wiki!
 * `1 < N < 10^5`
 * `1 < K < 10^3`
 * `1 < p(i) < 10^4`
+
+# The Algorithm
+
+## Find the optimal substructure
+
+
+
